@@ -89,7 +89,7 @@ def build_chunks():
         encoding="utf-8"
     )
 
-    print(f"Total pages processed: {len(pages)}")
+    print(f"Total pages processed: {len(pages)}") #
     print(f"Total chunks created: {len(output)}")
     print(f"Output saved to: {CHUNKS_FILE}")
 
