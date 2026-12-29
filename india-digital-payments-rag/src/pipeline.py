@@ -38,14 +38,15 @@ def answer_question(query: str, top_k: int = 5) -> dict:
 
     # Step 4: Return answer and source metadata.
     sources = [
-        {
-            "source": item.get("source"),
-            "page": item.get("page"),
-            "chunk_id": item.get("chunk_id"),
-            "rerank_score": item.get("rerank_score")
-        }
-        for item in ranked
-    ]
+    {
+        "source": item.get("source"),
+        "page": item.get("page"),
+        "chunk_id": item.get("chunk_id"),
+        "rerank_score": item.get("rerank_score"),
+        "text": item.get("text")
+    }
+    for item in ranked
+]
 
     return {
         "query": query,
