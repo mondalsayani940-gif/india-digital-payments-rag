@@ -1,0 +1,27 @@
+[
+  {
+    "question": "What should a customer do if a UPI transaction fails but the account is debited?",
+    "topic": "failed_upi_transaction",
+    "expected_source_types": ["RBI", "NPCI"]
+  },
+  {
+    "question": "Where can a consumer raise a complaint about a digital payment service?",
+    "topic": "consumer_grievance",
+    "expected_source_types": ["RBI", "National Consumer Helpline"]
+  },
+  {
+    "question": "What steps should someone take after suspecting a digital payment fraud?",
+    "topic": "suspected_fraud",
+    "expected_source_types": ["National Cyber Crime Reporting Portal", "RBI"]
+  },
+  {
+    "question": "What is the official procedure for escalating an unresolved complaint against a regulated entity?",
+    "topic": "complaint_escalation",
+    "expected_source_types": ["RBI"]
+  },
+  {
+    "question": "How can a user verify official guidance about UPI complaints?",
+    "topic": "source_verification",
+    "expected_source_types": ["NPCI", "RBI"]
+  }
+]

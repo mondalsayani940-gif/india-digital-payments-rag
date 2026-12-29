@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments and secrets
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Data and indexes (keep only folder placeholders)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+*.faiss
+*.index
+*.pkl
+
+# Model and experiment artifacts
+*.pt
+*.pth
+*.bin
+*.safetensors
+mlruns/
+wandb/
+.DS_Store
+Thumbs.db
